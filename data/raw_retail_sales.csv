@@ -1,0 +1,14 @@
+order_id,order_date,region,category,sub_category,product_name,customer_name,segment,quantity,unit_price,sales,profit
+ORD-1001,2025-01-05,North,Technology,Laptops,ProBook X15 Ultrabook,Aarav Sharma,Corporate,2,1150,2300,460
+ORD-1002,01/12/2025,south,Furniture,Chairs,ErgoMesh Executive Chair,Priya Nair,Consumer,4,320,1280,256
+ORD-1003,2025-01-18,East,Office Supplies,Paper,Premium A4 Copier Ream (Box),Rohan Das,Home Office,15,45,675,168.75
+ORD-1004,2025-01-24,West,Technology,Accessories,LogiWave Wireless Mechanical Keyboard,Sneha Patel,Consumer,6,130,780,195
+ORD-1004,2025-01-24,West,Technology,Accessories,LogiWave Wireless Mechanical Keyboard,Sneha Patel,Consumer,6,130,780,195
+ORD-1005,2025-02-03,North,Technology,Monitors,UltraView 27-inch 4K Monitor,Vikram Malhotra,Corporate,3,480,1440,316.8
+ORD-1009,2025-02-25,North,Furniture,Chairs,ErgoMesh Executive Chair,Siddharth Rao,Corporate,5,320,-1600,-320
+,2025-03-15,West,Furniture,Bookcases,,Unknown,Consumer,1,410,,
+ORD-1010,2025-03-04,South,Technology,Laptops,ProBook X15 Ultrabook,Divya Menon,Corporate,4,1150,4600,920
+ORD-1021,2025-06-06,West,Technology,Laptops,ProBook X15 Ultrabook,Nandini Shah,Corporate,5,1150,5750,1150
+ORD-1037,2025-10-05,North,Technology,Laptops,ZenCore Workstation 17,Aditya Kapoor,Corporate,4,1450,5800,1218
+ORD-1041,2025-11-04,West,Technology,Laptops,ProBook X15 Ultrabook,Siddhi Kulkarni,Corporate,6,1150,6900,1380
+ORD-1045,2025-12-03,North,Technology,Laptops,ZenCore Workstation 17,Raghavendra Singh,Corporate,5,1450,7250,1522.5
