@@ -1,6 +1,5 @@
 # Sales Performance Dashboard (Retail & E-Commerce)
-
-A complete, deployable **React + Vite + Tailwind CSS** web application for **Project #1: Sales Performance Dashboard** (`ABES_2ndYearBTechDataAnalystProjectList.xlsx`).
+(`ABES_2ndYearBTechDataAnalystProjectList.xlsx`).
 
 ## Folder Structure
 
